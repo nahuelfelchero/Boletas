@@ -1,0 +1,31 @@
+# .gitignore
+
+# --------------------------
+# Directorios de compilación de Python (cx_Freeze)
+# --------------------------
+# Directorio donde cx_Freeze guarda el ejecutable y sus dependencias
+build/
+dist/
+*.spec
+
+# --------------------------
+# Entornos Virtuales
+# --------------------------
+venv/
+env/
+.venv/
+.python-version
+__pycache__/
+
+# --------------------------
+# Archivos específicos de la aplicación
+# --------------------------
+# Archivos de registro o salida de datos generados por la app
+boletas.txt
+
+# --------------------------
+# Archivos de caché y temporales de Python
+# --------------------------
+*.pyc
+*.pyo
+*~

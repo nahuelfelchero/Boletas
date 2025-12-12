@@ -1,0 +1,6 @@
+# requirements.txt
+# Dependencia de la interfaz gráfica:
+wxPython
+
+# Dependencia para crear el ejecutable:
+cx-Freeze
